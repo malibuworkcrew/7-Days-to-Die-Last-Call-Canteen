@@ -1,0 +1,89 @@
+{
+  "id": "mwc-canteen",
+  "game": "7 Days to Die",
+  "title": "Last Call Canteen",
+  "repo": "7-Days-to-Die-Last-Call-Canteen",
+  "slug": "Last-Call-Canteen",
+  "version": "1.0.0-beta.1",
+  "app": "251570",
+  "mods": "Mods",
+  "platform": "profiles",
+  "folder": "MWCLastCallCanteen",
+  "process": [
+    "7DaysToDie",
+    "7DaysToDieServer"
+  ],
+  "unique": "MWCLastCallCanteen",
+  "identity": "ModInfo.xml",
+  "description": "7 Days to Die | Last Call Canteen | Cook six two-serving meals at a campfire with a pot. Turn crops and pantry finds into shared food, water, healing and stamina.",
+  "topics": [
+    "7-days-to-die",
+    "survival",
+    "cooking",
+    "xml",
+    "xpath",
+    "co-op",
+    "game-mod",
+    "modding"
+  ],
+  "settings": {
+    "breakfast": [
+      true,
+      null,
+      "Make the two breakfast recipes craftable."
+    ],
+    "pantry": [
+      true,
+      null,
+      "Make the two pantry recipes craftable."
+    ],
+    "harvest": [
+      true,
+      null,
+      "Make the two harvest recipes craftable."
+    ],
+    "portions": [
+      2,
+      [
+        1,
+        6
+      ],
+      "Servings per pot. Ingredient quantities stay fixed."
+    ],
+    "foodPercent": [
+      100,
+      [
+        50,
+        200
+      ],
+      "Percent of the listed food per portion."
+    ],
+    "cookSeconds": [
+      35,
+      [
+        5,
+        180
+      ],
+      "Base seconds per batch before modifiers."
+    ],
+    "healing": [
+      true,
+      null,
+      "Enable food health recovery."
+    ],
+    "stamina": [
+      true,
+      null,
+      "Enable the temporary food stamina bonus."
+    ]
+  },
+  "linux": ".local/share/7DaysToDie",
+  "profile": [
+    "APPDATA",
+    "7DaysToDie"
+  ],
+  "mac": "7DaysToDie",
+  "profileNames": [
+    "7daystodie"
+  ]
+}

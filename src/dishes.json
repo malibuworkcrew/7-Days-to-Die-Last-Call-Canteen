@@ -1,0 +1,105 @@
+[
+  [
+    "breakfast",
+    "Dawn",
+    "Dawn Patrol Hash",
+    "foodBaconAndEggs",
+    "FFE398",
+    42,
+    10,
+    12,
+    15,
+    {
+      "foodEgg": 3,
+      "foodCropPotato": 2,
+      "foodGrilledMeat": 1,
+      "drinkJarBoiledWater": 1
+    }
+  ],
+  [
+    "breakfast",
+    "Baker",
+    "Blacktop Berry Cakes",
+    "foodBlueberryPie",
+    "DFACFF",
+    36,
+    18,
+    6,
+    24,
+    {
+      "foodCornMeal": 3,
+      "foodEgg": 1,
+      "foodCropBlueberries": 4,
+      "drinkJarCoffee": 1
+    }
+  ],
+  [
+    "pantry",
+    "Dock",
+    "Dockside Chowder",
+    "foodShamChowder",
+    "AEDAF5",
+    52,
+    26,
+    20,
+    12,
+    {
+      "foodCanSalmon": 1,
+      "foodCanStock": 1,
+      "foodCropPotato": 2,
+      "foodCropCorn": 1
+    }
+  ],
+  [
+    "pantry",
+    "Rail",
+    "Rail Yard Chili",
+    "foodChiliDog",
+    "FF9278",
+    58,
+    10,
+    24,
+    16,
+    {
+      "foodCanChili": 1,
+      "foodCanBeef": 1,
+      "foodCornBread": 1,
+      "foodCropMushrooms": 2
+    }
+  ],
+  [
+    "harvest",
+    "Moon",
+    "Moonrise Hotpot",
+    "foodVegetableStew",
+    "A3E6A3",
+    50,
+    32,
+    15,
+    20,
+    {
+      "foodCropPumpkin": 1,
+      "foodCropCorn": 3,
+      "foodCropMushrooms": 2,
+      "drinkJarRedTea": 1
+    }
+  ],
+  [
+    "harvest",
+    "Bells",
+    "Last Bell Supper",
+    "foodGumboStew",
+    "FFC184",
+    75,
+    24,
+    30,
+    30,
+    {
+      "foodGrilledMeat": 2,
+      "foodCanPeas": 1,
+      "foodCropPotato": 3,
+      "foodHoney": 1,
+      "drinkJarBoiledWater": 1
+    }
+  ]
+]

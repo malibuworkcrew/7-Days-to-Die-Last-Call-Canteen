@@ -1,0 +1,10 @@
+{
+  "breakfast": true,
+  "pantry": true,
+  "harvest": true,
+  "portions": 2,
+  "foodPercent": 100,
+  "cookSeconds": 35,
+  "healing": true,
+  "stamina": true
+}
